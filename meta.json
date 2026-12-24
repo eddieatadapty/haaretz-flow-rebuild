@@ -1,0 +1,23 @@
+{
+ "app": "Haaretz - Israel News",
+ "app_store_id": "504537897",
+ "liveUrl": "https://eddieatadapty.github.io/haaretz-flow-rebuild/",
+ "flows": [
+  {"channel": "Meta", "ad": "app ad, “Follow the story while it’s still unfolding”", "headline": "Follow the story while it’s still unfolding", "paywall_opens_on": "Annual plan, $12.42 a month", "note": "one free story with Follow and its alert before any price"},
+  {"channel": "Meta", "ad": "The State of Israel daily briefing", "headline": "When the region shifts, start here", "paywall_opens_on": "Annual plan with the 2 free weeks as Today, Day 12, Day 14", "note": "today’s three stories in Your Daily Brief before any price"},
+  {"channel": "Meta", "ad": "Jewish World newsletter", "headline": "A weekly guide to Jewish life today", "paywall_opens_on": "Annual plan under a reader’s App Store review and 4.1 stars", "note": "this week’s story and Shabbat times switched on before any price"}
+ ],
+ "prices": {"yearly": "$149.00", "monthly": "$15.99", "trial": "2 weeks", "source": "App Store listing (US)"},
+ "today": {"text": "every install opens on the same front page, whatever ad it came from", "source": "audit_frames"},
+ "asks": [],
+ "paywall": {"headline": "Never lose the thread of Israel news", "uses_answers": true},
+ "rebuild": "each ad gets its own first launch: its own line first, one question, a first story before the price, and a paywall that names what they follow",
+ "ideas": [
+  {"n": 1, "title": "Open on the ad’s own promise", "screen": "Welcome", "outcome": "CR to subscription +5–10%"},
+  {"n": 2, "title": "One question: what they came to follow", "screen": "One question", "outcome": "CR to subscription +5–10%"},
+  {"n": 3, "title": "A first story before the price", "screen": "First story", "outcome": "CR to subscription +10–20%"},
+  {"n": 4, "title": "Name what they follow on the paywall", "screen": "Paywall", "outcome": "CR to subscription +5–15%"},
+  {"n": 5, "title": "Lead with the year at $12.42 a month", "screen": "Offer on close", "outcome": "ARPU +5–15%"}
+ ],
+ "languages": ["en", "he"]
+}
